@@ -1,7 +1,7 @@
 """Write the worst advice I ever actually followed, in one line, to $MAKEFUN_OUTPUT_DIR/entry.txt."""
 import os
 
-ENTRY = "'Use your dog's name as your password,' my cousin said; the bank wanted a number and a symbol, so the dog is now Biscuit7!"
+ENTRY = "'Never admit you forgot someone's name,' Dad said \u2014 eleven years later, even my neighbour Tim's mum calls him Steve."
 
 
 def main():
